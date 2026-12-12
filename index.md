@@ -64,7 +64,15 @@ You can access my CV [here](assets/files/cv.pdf) (last updated: November 2026). 
 **Lin, Y**. (2024). “[Causal Inference in International Political Economy: Hurdles and Advancements](https://medium.com/@dlab-berkeley/causal-inference-in-international-political-economy-hurdles-and-advancements-e6d9b1fd259b).” *Berkeley Social Science Data Lab*.
 
 ## Working Papers
-1. Economic Security and Global Firms' Socio-Political Strategy **[Job Market Paper]**
+1. Geopolitics and Multinational Enterprises' CPA-CSR Strategy
+   <ul style="margin:0; padding-left:0.8em; list-style-position: inside;">
+     <li style="list-style-type: disc; color: black; margin:0;">
+       <em>Job market paper</em>
+     </li>
+     <li style="list-style-type: disc; color: black; margin:0;">
+       <em>Under review at Management Science (paper title adapted for peer review)</em>
+     </li>
+   </ul>
    <div style="margin: 8px 0 16px 0;">
      <details style="display: inline-block;">
        <summary style="cursor:pointer; color:#2a9fd6; list-style:none; display:inline-block;">Abstract</summary>
@@ -72,10 +80,8 @@ You can access my CV [here](assets/files/cv.pdf) (last updated: November 2026). 
    How do foreign multinational enterprises (MNEs) respond when host country politicians frame them as national security threats? I argue that economic security (ES)—the framing of foreign investment as a national security threat—shapes how MNEs choose between lobbying and social investment. Under emergent ES risk, MNEs substitute social investment for lobbying to establish stakeholder legitimacy. Once ES risk consolidates, however, high-profile social investment becomes a liability, as local embeddedness now reads as suspicious foreign influence, so MNEs scale back both lobbying and social investment. Using a staggered difference-in-differences design that links an original dataset of ES bills in the U.S. Congress (2005-2024) to 634 foreign MNEs operating in the United States (2013-2024), I find empirical support for these propositions. Twenty-one interviews with corporate and policy professionals further reveal corporate logic and actions under different risk levels. Moreover, an additional test on 5,484 legislator-session observations shows that ES bill sponsorship rises only when competitive elections coincide with constituent exposure to foreign import competition, confirming the electoral nature of the risk. Overall, this paper shows that the trade-off between corporate political and social strategies depends on the ES risk's developmental stages, offering managerial guidance for global firms to operate amid rising geopolitical tension.
     </p>
      </details>
-     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6933318" target="_blank" rel="noopener noreferrer" style="color:#2a9fd6; text-decoration:none; margin-left: 16px;">Preprint</a>
-   </div>
    
-2. Sink or Swim Together? How the Rule of Law Affects Cross-Border Investment
+3. Sink or Swim Together? How the Rule of Law Affects Cross-Border Investment
    <ul style="margin:0; padding-left:0.8em; list-style-position: inside;">
      <li style="list-style-type: disc; color: black; margin:0;">
        <em>Invited to submit full paper</em>
