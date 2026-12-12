@@ -64,7 +64,7 @@ You can access my CV [here](assets/files/cv.pdf) (last updated: November 2026). 
 **Lin, Y**. (2024). “[Causal Inference in International Political Economy: Hurdles and Advancements](https://medium.com/@dlab-berkeley/causal-inference-in-international-political-economy-hurdles-and-advancements-e6d9b1fd259b).” *Berkeley Social Science Data Lab*.
 
 ## Working Papers
-1. When Legitimacy Becomes a Liability: How Economic Security Shapes Global Firms' Socio-Political Strategy **[Job Market Paper]**
+1. Economic Security and Global Firms' Socio-Political Strategy **[Job Market Paper]**
    <div style="margin: 8px 0 16px 0;">
      <details style="display: inline-block;">
        <summary style="cursor:pointer; color:#2a9fd6; list-style:none; display:inline-block;">Abstract</summary>
