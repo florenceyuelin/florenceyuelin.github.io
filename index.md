@@ -153,7 +153,8 @@ and replicable workflow that lowers the barrier to large-scale data integration 
 2. Navigating the Chasm: How Political Signal Incongruence Shapes Corporate Nonmarket Strategy (with [Jin Hyung Kim](https://business.gwu.edu/jin-hyung-kim))<script src="{{ '/assets/js/collapsible.js' | relative_url }}?v=3"></script>
    
 3. Caught in the Crossfire: Electric Vehicle Firms under Economic Security
-   <ul style="margin:0 0 16px 0; padding-left:0.8em; list-style-position: inside;">
+   {: style="margin-bottom:0;"}
+   <ul style="margin:0 0 20px 0; padding-left:0.8em; list-style-position: inside;">
      <li style="list-style-type: disc; color: black; margin:0;">
        <em>Nominated for Best Paper Prize and PhD Paper Prize, Strategic Management Society 2025 Conference</em>
      </li>
